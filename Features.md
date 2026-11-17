@@ -75,6 +75,14 @@ Every key is on [[Keybindings Mac]].
 Copy mode uses vi keys: <kbd>v</kbd> starts a selection, <kbd>y</kbd> copies
 it to the system clipboard. Mouse is on and scrollback is 20,000 lines.
 
+### uv
+
+Python versions, virtual environments and tools. Pythons install into
+`~/.local/bin` (`uv python install 3.13` gives `python3.13`); `uv python pin`
+writes a `.python-version`, `uv venv` makes an environment and `uv run` runs
+inside it. Tab completion comes from the package where it ships one
+(Homebrew does), otherwise from `uv generate-shell-completion`.
+
 ### gotop
 
 Per-core CPU graph across the top, disk and memory below it, then network and
@@ -84,7 +92,7 @@ processes. Temperatures in °C.
 
 - **Homebrew** on `PATH`
 - **Toolchains**, each set up only if it's installed: Rust (cargo), Lean
-  (elan), Bun, .NET, nvm, pyenv, opam, SDKMAN, VS Code's `code` command
+  (elan), Bun, .NET, nvm, opam, SDKMAN, VS Code's `code` command
 - **Colima**: `DOCKER_HOST` points at Colima's socket, once `~/.colima` exists
 - **AWS SAM CLI** telemetry off
 - **`og [remote]`**: opens the repo's remote (default `origin`) in the browser
