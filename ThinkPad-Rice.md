@@ -53,9 +53,6 @@ System setup:
 
 * [xsnow](https://sourceforge.net/projects/xsnow/) mildly working on wayland
 
-## Credits
-- Inspired by and stolen from many creative and amazing people whose names will one day be listed here
-
 [terminals]: https://i.imgur.com/kKKcTOy.png "Terminals"
 [applications]: https://i.imgur.com/zhag6dt.png "Applications"
 [file_explorer]: https://i.imgur.com/up3KT5l.png "File Explorer"
