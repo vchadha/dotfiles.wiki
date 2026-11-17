@@ -13,7 +13,7 @@ has the short list.
 - Right: how long the last command took, the git branch (green when clean,
   yellow with uncommitted changes), and the full path. Git info refreshes
   when the shell starts and after `cd`, `cp`, `git`, `dots`, `rm`, `touch`,
-  `mv` or `vim`, which keeps the prompt fast in big repos.
+  `mv` or `vim`, so other commands don't wait on git in big repos.
 
 **History**: 5,000 commands saved and shared live between open shells.
 A command repeated straight away is saved once, and one starting with a space
@@ -58,7 +58,8 @@ aliases and `subtree` are zsh-only.
 | `lookup '*.js' pattern` | grep every file under `.` whose name matches |
 | `scratch` | opens a shell in a new temp folder, deletes it on exit |
 | `subtree '*.js' src` | `tree` showing only matching files (zsh; needs `tree`) |
-| `append_path DIR`, `prepend_path DIR` | add `DIR` to `PATH` unless it's already there |
+| `append_path DIR` | add `DIR` to the end of `PATH`, unless it's already there |
+| `prepend_path DIR` | put `DIR` first in `PATH`, moving it if it's already there |
 
 ### vim
 
@@ -139,7 +140,7 @@ rest of `~/.claude` (transcripts, memory, login) is never tracked.
 
 ### Shell
 
-- **ssh-agent**: one agent shared by every shell; asks for your key once
+- **ssh-agent**: reused across shells; asks for your key when it starts a new one
 - **`update_mirrors`**: prints the 5 fastest pacman mirrors in France and the UK
 - **`rsteam`**: starts Steam with the system GIO/GLib libraries preloaded,
   output logged to `/tmp/dumps/`
