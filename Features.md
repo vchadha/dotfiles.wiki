@@ -97,6 +97,11 @@ inside it. Tab completion comes from the package where it ships one
 Per-core CPU graph across the top, disk and memory below it, then network and
 processes. Temperatures in °C.
 
+### Claude Code
+
+`~/.claude/CLAUDE.md`: instructions Claude Code follows in every project. The
+rest of `~/.claude` (transcripts, memory, login) is never tracked.
+
 ## `macos` (every Mac)
 
 - **Homebrew** on `PATH`
