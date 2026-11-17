@@ -3,7 +3,7 @@ My Arch Linux setup on the ThinkPad, before the repo moved to Stow.
 System setup:
 
 + **OS**: Arch Linux
-+ **DSP** [wayland](https://github.com/wayland-project/wayland)
++ **Display server**: [wayland](https://github.com/wayland-project/wayland)
 + **WM**: [sway](https://github.com/swaywm/sway)
 + **Taskbar**: [waybar](https://github.com/Alexays/Waybar)
 + **Shell**: [zsh](https://wiki.archlinux.org/index.php/Zsh)
@@ -16,29 +16,29 @@ System setup:
 ## Preview
 
 ### Terminals
-![alt text][terminals]
+![Terminals][terminals]
 
-### Firfox with Tabliss
-![alt text][firefox]
+### Firefox with Tabliss
+![Firefox][firefox]
 
 ### Applications
-![alt text][applications]
+![Applications][applications]
 
 * [Zathura](https://github.com/pwmt/zathura)
 * [ncmpcpp](https://github.com/ncmpcpp/ncmpcpp)
 * Spotify
 
 ### Nautilus File Explorer
-![alt text][file_explorer]
+![File explorer][file_explorer]
 
 ### Rofi Launcher
-![alt text][launcher]
+![App launcher][launcher]
 
 ### Rofi Power Script
-![alt text][power_script]
+![Power menu][power_script]
 
 ### Process Managers
-![alt text][processes]
+![Process managers][processes]
 
 * [gotop](https://github.com/xxxserxxx/gotop)
 * [htop](https://github.com/htop-dev/htop/)
@@ -46,10 +46,10 @@ System setup:
     * [buddhasay](https://github.com/luisonthekeyboard/buddhasay)
 
 ### VSCode with Tokyo City Theme
-![alt text][vscode]
+![VS Code][vscode]
 
 ### Happy Holidays All!
-![alt text][xsnow]
+![Snow on the desktop][xsnow]
 
 * [xsnow](https://sourceforge.net/projects/xsnow/) mildly working on wayland
 

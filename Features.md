@@ -11,12 +11,13 @@ has the short list.
   pane doesn't count as one). A yellow `!` in front means the last command
   failed. As root, the username shows up in yellow.
 - Right: how long the last command took, the git branch (green when clean,
-  yellow with uncommitted changes), and the full path. Git info only
-  refreshes after `cd`, `cp`, `git`, `rm`, `touch`, `mv` or `vim`, which keeps
-  the prompt fast in big repos.
+  yellow with uncommitted changes), and the full path. Git info refreshes
+  when the shell starts and after `cd`, `cp`, `git`, `dots`, `rm`, `touch`,
+  `mv` or `vim`, which keeps the prompt fast in big repos.
 
 **History**: 5,000 commands saved and shared live between open shells.
-Duplicates are dropped, and a command starting with a space isn't saved.
+A command repeated straight away is saved once, and one starting with a space
+isn't saved.
 <kbd>↑</kbd>/<kbd>↓</kbd> search history for lines starting with the first
 word you've typed.
 
@@ -24,7 +25,8 @@ word you've typed.
 
 - Exact match first, then case-insensitive
 - Partial words work: `f.b` completes to `foo.bar`
-- Menu you can move through with the arrow keys, grouped under headings
+- <kbd>Tab</kbd> fills in the first match straight away; <kbd>Tab</kbd> again
+  or the arrow keys move through the rest, grouped under headings
 
 **Plugins**
 
@@ -34,13 +36,18 @@ word you've typed.
 - sudo: <kbd>Esc</kbd> <kbd>Esc</kbd> puts `sudo` in front of the current
   line, or the last command if the line is empty.
 
+**Keys**: emacs-style (<kbd>Ctrl</kbd>+<kbd>A</kbd> / <kbd>E</kbd> for start /
+end of line, <kbd>Ctrl</kbd>+<kbd>R</kbd> to search history), even though the
+editor is vim.
+
 **Aliases**: `ll` (`ls -al`), `lt` (`ls -lt`, newest first), `....` (up two
 folders).
 
 ### bash and sh
 
-Same environment variables and functions as zsh, from `~/.shell/`. The prompt,
-plugins and completion are zsh-only.
+bash gets the same environment variables and the shared functions, from
+`~/.shell/`. sh gets the environment only. The prompt, plugins, completion,
+aliases and `subtree` are zsh-only.
 
 ### Functions
 
@@ -50,12 +57,13 @@ plugins and completion are zsh-only.
 | `dots install <profile>` | runs the repo's `install.sh`, from any folder |
 | `lookup '*.js' pattern` | grep every file under `.` whose name matches |
 | `scratch` | opens a shell in a new temp folder, deletes it on exit |
-| `subtree '*.js' src` | `tree` showing only matching files (zsh) |
-| `append_path DIR`, `prepend_path DIR` | add `DIR` to `PATH` without duplicates |
+| `subtree '*.js' src` | `tree` showing only matching files (zsh; needs `tree`) |
+| `append_path DIR`, `prepend_path DIR` | add `DIR` to `PATH` unless it's already there |
 
 ### vim
 
-- 4-space indent with spaces, text wraps at 75 columns
+- 4-space indent with spaces
+- Prose (Markdown, plain text, commit messages) wraps at 75 columns; code doesn't
 - Mouse on; search highlights as you type, <kbd>\\</kbd> <kbd>Space</kbd> clears it
 - Plugins:
   - [NERDTree](https://github.com/preservim/nerdtree) file tree, with
@@ -69,8 +77,9 @@ plugins and completion are zsh-only.
 
 ### tmux
 
-Prefix is <kbd>Ctrl</kbd>+<kbd>a</kbd>. Windows and panes are numbered from 1.
-Every key is on [[Keybindings Mac]].
+Prefix is <kbd>Ctrl</kbd>+<kbd>a</kbd>; press it twice to send
+<kbd>Ctrl</kbd>+<kbd>a</kbd> to the shell. Windows and panes are numbered
+from 1. Every key is on [[Keybindings Mac]] (same on the ThinkPad).
 
 Copy mode uses vi keys: <kbd>v</kbd> starts a selection, <kbd>y</kbd> copies
 it to the system clipboard. Mouse is on and scrollback is 20,000 lines.
@@ -146,5 +155,5 @@ processes. Temperatures in °C.
 
 - **Playdate SDK**: `PLAYDATE_SDK_PATH` and its tools on `PATH`, if the SDK is
   in `~/Developer/PlaydateSDK`
-- **nom** RSS reader on `PATH`
+- **nom** RSS reader on `PATH`, if it's in `~/Developer/RSS/nom`
 - **Unity CLI** environment

@@ -8,18 +8,19 @@ them in the app's settings will differ.
   zsh never sees them, so these stop working in a tmux pane:
   | Key | zsh would do | Instead, in tmux |
   |---|---|---|
-  | Ctrl+A | start of line | <kbd>Home</kbd>, or leave tmux |
+  | Ctrl+A | start of line | press Ctrl+A twice, or <kbd>Home</kbd> |
   | Ctrl+L | clear screen | `clear`, or Ghostty's <kbd>Cmd</kbd>+<kbd>K</kbd> |
   | Ctrl+K | delete to end of line | — |
   | Ctrl+H, Ctrl+J | backspace, enter | <kbd>Backspace</kbd>, <kbd>Return</kbd> |
 - **Option+J / Option+K (tmux windows) need Option to act as Alt.** Ghostty
-  does that by default only on U.S. and U.S. International layouts (this
-  Mac is U.S.). On any other layout, Option+J types `∆`; add
+  does that by default only on U.S. and U.S. International layouts. On any
+  other layout, Option+J types `∆`; add
   `macos-option-as-alt = left` to Ghostty's config.
 - **Rectangle vs tmux:** Rectangle's Ctrl+Option+J/K snap windows to
   corners; tmux's Option+J/K (no Ctrl) switch windows. Close, but no clash.
 - **Rectangle picks its shortcut set on first launch.** These are the
-  "Rectangle" defaults (Ctrl+Option), confirmed against this Mac's menu. If
+  "Rectangle" defaults (Ctrl+Option), confirmed against the home MacBook
+  Pro's menu. If
   a Mac picked "Spectacle" instead, the halves and maximize are Cmd+Option.
 
 ## Rectangle (window snapping)
@@ -100,10 +101,11 @@ From a shell: `tmux new -s name`, `tmux ls`, `tmux attach -t name`.
 |---|---|
 | <kbd>↑</kbd> / <kbd>↓</kbd> | history, matching the first word typed |
 | <kbd>→</kbd> or <kbd>End</kbd> | accept the grey suggestion |
-| <kbd>Tab</kbd> | completion menu (arrow keys to move) |
+| <kbd>Tab</kbd> | fill in the first match; again, or arrow keys, for the rest |
 | <kbd>Ctrl</kbd>+<kbd>R</kbd> | search history |
 | <kbd>Esc</kbd> <kbd>Esc</kbd> | put `sudo` in front (or of the last command) |
-| <kbd>Ctrl</kbd>+<kbd>A</kbd> / <kbd>E</kbd> | start / end of line (not in tmux, see above) |
+| <kbd>Ctrl</kbd>+<kbd>A</kbd> / <kbd>E</kbd> | start / end of line (in tmux, Ctrl+A twice) |
+| <kbd>Home</kbd> | start of line |
 | <kbd>Ctrl</kbd>+<kbd>W</kbd> / <kbd>U</kbd> | delete word / whole line |
 
 ## vim
