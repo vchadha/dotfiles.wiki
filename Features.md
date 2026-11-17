@@ -47,6 +47,7 @@ plugins and completion are zsh-only.
 | Function | What it does |
 |---|---|
 | `dots status` | git for the dotfiles repo, from any folder |
+| `dots install <profile>` | runs the repo's `install.sh`, from any folder |
 | `lookup '*.js' pattern` | grep every file under `.` whose name matches |
 | `scratch` | opens a shell in a new temp folder, deletes it on exit |
 | `subtree '*.js' src` | `tree` showing only matching files (zsh) |
@@ -69,19 +70,7 @@ plugins and completion are zsh-only.
 ### tmux
 
 Prefix is <kbd>Ctrl</kbd>+<kbd>a</kbd>. Windows and panes are numbered from 1.
-
-| Keys | Action |
-|---|---|
-| prefix <kbd>v</kbd> / <kbd>h</kbd> | split side by side / stacked, in the current folder |
-| <kbd>Ctrl</kbd>+<kbd>h</kbd><kbd>j</kbd><kbd>k</kbd><kbd>l</kbd> | move between panes (no prefix) |
-| prefix <kbd>+</kbd> | zoom the pane |
-| prefix <kbd>w</kbd> / <kbd>n</kbd> | new window / rename window |
-| <kbd>Alt</kbd>+<kbd>j</kbd> / <kbd>k</kbd> | previous / next window (no prefix) |
-| prefix <kbd>x</kbd> / <kbd>X</kbd> | close pane / window |
-| prefix <kbd>Ctrl</kbd>+<kbd>x</kbd> | close every other window (asks first) |
-| prefix <kbd>Q</kbd> | end the session (asks first) |
-| prefix <kbd>Ctrl</kbd>+<kbd>s</kbd> | show/hide the status bar |
-| prefix <kbd>r</kbd> | reload the config |
+Every key is on [[Keybindings Mac]].
 
 Copy mode uses vi keys: <kbd>v</kbd> starts a selection, <kbd>y</kbd> copies
 it to the system clipboard. Mouse is on and scrollback is 20,000 lines.
@@ -107,15 +96,7 @@ processes. Temperatures in °C.
 
 ### sway
 
-<kbd>Super</kbd> is the modifier.
-
-| Keys | Action |
-|---|---|
-| <kbd>Super</kbd>+<kbd>Enter</kbd> | terminal (kitty) |
-| <kbd>Super</kbd>+<kbd>d</kbd> | app launcher (rofi) |
-| <kbd>Super</kbd>+<kbd>Esc</kbd> | power menu: shut down, reboot, suspend, log out, lock |
-| <kbd>Super</kbd>+<kbd>Shift</kbd>+<kbd>q</kbd> | close window |
-| <kbd>Super</kbd>+<kbd>Shift</kbd>+<kbd>e</kbd> | exit sway (asks first) |
+<kbd>Super</kbd> is the modifier; every key is on [[Keybindings ThinkPad]].
 
 - Gaps between windows. kitty, Nautilus, pavucontrol, Blueman and a few
   others open floating.
