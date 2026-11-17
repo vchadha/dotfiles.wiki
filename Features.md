@@ -11,15 +11,18 @@ has the short list.
   pane doesn't count as one). A yellow `!` in front means the last command
   failed. As root, the username shows up in yellow.
 - Right: how long the last command took, the git branch (green when clean,
-  yellow with uncommitted changes), and the full path. Git info refreshes
-  when the shell starts and after `cd`, `cp`, `git`, `dots`, `rm`, `touch`,
-  `mv` or `vim`, so other commands don't wait on git in big repos.
+  yellow with uncommitted changes), and the full path.
+- The git branch only updates when the shell starts and after `cd`, `cp`,
+  `git`, `dots`, `rm`, `touch`, `mv` or `vim`. That keeps the prompt fast in
+  big repos.
 
-**History**: 5,000 commands saved and shared live between open shells.
-A command repeated straight away is saved once, and one starting with a space
-isn't saved.
-<kbd>↑</kbd>/<kbd>↓</kbd> search history for lines starting with the first
-word you've typed.
+**History**
+
+- 5,000 commands, shared live between open terminals
+- A command repeated straight away is saved once
+- A command starting with a space isn't saved
+- <kbd>↑</kbd>/<kbd>↓</kbd> show only past commands that start with what
+  you've typed
 
 **Completion**
 
@@ -36,18 +39,18 @@ word you've typed.
 - sudo: <kbd>Esc</kbd> <kbd>Esc</kbd> puts `sudo` in front of the current
   line, or the last command if the line is empty.
 
-**Keys**: emacs-style (<kbd>Ctrl</kbd>+<kbd>A</kbd> / <kbd>E</kbd> for start /
-end of line, <kbd>Ctrl</kbd>+<kbd>R</kbd> to search history), even though the
-editor is vim.
+**Keys**: emacs-style, even though the editor is vim. <kbd>Ctrl</kbd>+<kbd>A</kbd>
+/ <kbd>E</kbd> go to the start / end of the line, <kbd>Ctrl</kbd>+<kbd>R</kbd>
+searches history.
 
 **Aliases**: `ll` (`ls -al`), `lt` (`ls -lt`, newest first), `....` (up two
 folders).
 
 ### bash and sh
 
-bash gets the same environment variables and the shared functions, from
-`~/.shell/`. sh gets the environment only. The prompt, plugins, completion,
-aliases and `subtree` are zsh-only.
+bash gets the same environment variables and functions as zsh. sh gets the
+environment variables only. The prompt, plugins, completion, aliases and
+`subtree` are zsh-only.
 
 ### Functions
 
@@ -87,11 +90,11 @@ it to the system clipboard. Mouse is on and scrollback is 20,000 lines.
 
 ### uv
 
-Python versions, virtual environments and tools. Pythons install into
-`~/.local/bin` (`uv python install 3.13` gives `python3.13`); `uv python pin`
-writes a `.python-version`, `uv venv` makes an environment and `uv run` runs
-inside it. Tab completion comes from the package where it ships one
-(Homebrew does), otherwise from `uv generate-shell-completion`.
+Manages Python versions, virtual environments and tools. Tab completion works.
+
+- `uv python install 3.13` installs `python3.13` into `~/.local/bin`
+- `uv python pin` picks the version for a project
+- `uv venv` makes an environment; `uv run` runs a command inside it
 
 ### gotop
 

@@ -1,6 +1,5 @@
-Every shortcut on the Macs, by app. Rectangle and Ghostty aren't configured
-in the repo, so their sections show the defaults; a Mac where you changed
-them in the app's settings will differ.
+Every shortcut on the Macs, by app. Rectangle and Ghostty use their default
+shortcuts; the repo doesn't change them.
 
 ## Watch out for
 
@@ -12,16 +11,14 @@ them in the app's settings will differ.
   | Ctrl+L | clear screen | `clear`, or Ghostty's <kbd>Cmd</kbd>+<kbd>K</kbd> |
   | Ctrl+K | delete to end of line | — |
   | Ctrl+H, Ctrl+J | backspace, enter | <kbd>Backspace</kbd>, <kbd>Return</kbd> |
-- **Option+J / Option+K (tmux windows) need Option to act as Alt.** Ghostty
-  does that by default only on U.S. and U.S. International layouts. On any
-  other layout, Option+J types `∆`; add
+- **Option+J / Option+K (tmux windows) only work on U.S. keyboard layouts.**
+  On other layouts, Option+J types `∆` instead. To fix it, add
   `macos-option-as-alt = left` to Ghostty's config.
 - **Rectangle vs tmux:** Rectangle's Ctrl+Option+J/K snap windows to
   corners; tmux's Option+J/K (no Ctrl) switch windows. Close, but no clash.
-- **Rectangle picks its shortcut set on first launch.** These are the
-  "Rectangle" defaults (Ctrl+Option), confirmed against the home MacBook
-  Pro's menu. If
-  a Mac picked "Spectacle" instead, the halves and maximize are Cmd+Option.
+- **Rectangle asks which shortcuts to use the first time it runs.** This page
+  lists the "Rectangle" set (Ctrl+Option). If you picked "Spectacle", the
+  halves and maximize use Cmd+Option instead.
 
 ## Rectangle (window snapping)
 

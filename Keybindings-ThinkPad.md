@@ -3,11 +3,8 @@ the same as on the Mac.
 
 ## Watch out for
 
-- **Inside tmux, Ctrl+A, Ctrl+H, Ctrl+J, Ctrl+K and Ctrl+L belong to tmux**,
-  so zsh's start of line, backspace, enter, delete to end of line and clear
-  screen don't work in a tmux pane. Press Ctrl+A twice (or <kbd>Home</kbd>)
-  for start of line, and use `clear` and the real <kbd>Backspace</kbd> /
-  <kbd>Return</kbd>.
+- **Inside tmux, Ctrl+A, Ctrl+H, Ctrl+J, Ctrl+K and Ctrl+L belong to tmux.**
+  The [[Keybindings Mac]] page has a table of what to press instead.
 - **kitty's shortcuts use Ctrl+Shift**, tmux's use Ctrl or the prefix, and
   sway's use Super, so none of them clash.
 
