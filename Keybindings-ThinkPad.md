@@ -4,7 +4,7 @@ The ThinkPad-only shortcuts (Arch + sway), by app.
 
 - **tmux takes five Ctrl keys from zsh.** [[Keybindings Shared]] lists them and
   what to press instead.
-- **kitty's shortcuts use Ctrl+Shift**, tmux's use Ctrl or the prefix, and
+- **kitty's shortcuts use Ctrl+Shift**, tmux's use Ctrl, Alt or the prefix, and
   sway's use Super, so none of them clash.
 
 ## sway

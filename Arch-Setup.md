@@ -10,7 +10,7 @@ first.
 ```sh
 sudo pacman -S sway swaybg swayidle swaylock foot waybar mako rofi \
     grim slurp wl-clipboard playerctl python-gobject brightnessctl libpulse \
-    imv pacman-contrib ttf-nerd-fonts-symbols
+    pipewire-pulse wireplumber imv pacman-contrib ttf-nerd-fonts-symbols
 ```
 
 | Package | Needed for |
@@ -22,6 +22,7 @@ sudo pacman -S sway swaybg swayidle swaylock foot waybar mako rofi \
 | `wl-clipboard` | copying from tmux |
 | `playerctl`, `python-gobject` | Waybar's now-playing text; `playerctl` also runs the play and skip keys |
 | `brightnessctl`, `libpulse` | brightness and volume keys |
+| `pipewire-pulse`, `wireplumber` | sound |
 | `imv` | `slideshow.sh` |
 | `pacman-contrib` | `update_mirrors` |
 | `ttf-nerd-fonts-symbols` | icons in Waybar and rofi |
@@ -49,9 +50,15 @@ to build them.
 | `gotop` | gotop |
 | `steam-native-runtime` | `rsteam` |
 
+Steam needs two more things: `xorg-xwayland` from `pacman`, because it's an X11 app,
+and the [multilib](https://wiki.archlinux.org/title/Official_repositories#multilib)
+repo turned on.
+
 ## After installing
 
 - Put some images in `~/Pictures/background`. `slideshow.sh` and `bg_changer.sh`
   need them.
-- On a machine that isn't the ThinkPad, add your own `~/.config/sway/host.conf` in a
-  `host-<name>/` package. It sets up monitors and input devices.
+- On the ThinkPad, start mpd now and at every login, or ncmpcpp can't connect:
+  `systemctl --user enable --now mpd`
+- On any other machine, create `host-<name>/.config/sway/host.conf` in the repo. It
+  sets up monitors and input devices.

@@ -46,7 +46,7 @@ folders).
 ### bash and sh
 
 bash gets the same environment variables and functions as zsh. sh gets the
-environment variables only. The prompt, plugins, completion, aliases and
+environment variables only. The prompt, plugins, completion, the aliases above and
 `subtree` are zsh-only.
 
 ### Functions

@@ -36,7 +36,7 @@ here; check Settings → Shortcuts if you use a second screen.
 
 ## Ghostty
 
-Mostly Cmd, so nothing here reaches tmux or zsh.
+Mostly Cmd, so nothing here clashes with tmux or zsh.
 
 | Keys | Action |
 |---|---|
