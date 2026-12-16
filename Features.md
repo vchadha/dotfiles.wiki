@@ -82,11 +82,8 @@ to the system clipboard.
 
 ### uv
 
-Manages Python versions, virtual environments and tools. Tab completion works.
-
-- `uv python install 3.13` installs `python3.13` into `~/.local/bin`
-- `uv python pin` picks the version for a project
-- `uv venv` makes an environment; `uv run` runs a command inside it
+Manages Python versions, virtual environments and tools. Tab completion works, and
+the commands it installs go in `~/.local/bin`, which is on `PATH`.
 
 ### gotop
 

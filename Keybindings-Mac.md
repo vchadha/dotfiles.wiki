@@ -29,10 +29,8 @@ All Ctrl+Option.
 | <kbd>Delete</kbd> | restore the size it had before |
 | <kbd>Shift</kbd>+<kbd>↑</kbd> | full height |
 
-Centre Section, Almost Maximise, and everything under Move to Edge,
-Fourths and Sixths have no shortcut. Rectangle's source also gives
-Ctrl+Option+Cmd+←/→ to previous / next display, but they aren't in the menu
-here; check Settings → Shortcuts if you use a second screen.
+If you use a second screen, look in Settings → Shortcuts for the keys that move a
+window to it.
 
 ## Ghostty
 
@@ -56,8 +54,7 @@ Mostly Cmd, so nothing here clashes with tmux or zsh.
 | <kbd>Cmd</kbd>+<kbd>,</kbd> / <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>,</kbd> | open / reload config |
 | <kbd>Option</kbd>+<kbd>←</kbd> / <kbd>→</kbd> | back / forward a word |
 
-Ghostty splits and tabs close with the window. tmux sessions survive it, and
-SSH disconnects.
+Closing the window ends Ghostty's tabs and splits. tmux sessions keep running.
 
 ## tmux, zsh, vim
 

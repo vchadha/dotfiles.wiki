@@ -50,8 +50,8 @@ Screenshots go to `~/Pictures/Screenshots/`.
 | <kbd>Super</kbd>+<kbd>Shift</kbd>+<kbd>1</kbd>…<kbd>8</kbd> | move window there |
 | <kbd>Super</kbd>+<kbd>B</kbd> / <kbd>V</kbd> | next window opens beside / below |
 | <kbd>Super</kbd>+<kbd>S</kbd> / <kbd>W</kbd> / <kbd>E</kbd> | stacked / tabbed / toggle split |
-| <kbd>Super</kbd>+<kbd>Shift</kbd>+<kbd>-</kbd> | send window to the scratchpad |
-| <kbd>Super</kbd>+<kbd>-</kbd> | show / cycle the scratchpad |
+| <kbd>Super</kbd>+<kbd>Shift</kbd>+<kbd>-</kbd> | hide the window in the scratchpad |
+| <kbd>Super</kbd>+<kbd>-</kbd> | bring hidden windows back, one at a time |
 
 **Media keys**
 

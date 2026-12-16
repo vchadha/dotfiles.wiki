@@ -31,7 +31,7 @@ Prefix is <kbd>Ctrl</kbd>+<kbd>A</kbd>: press it, let go, then the key.
 | prefix <kbd>d</kbd> | detach (session keeps running) |
 | prefix <kbd>s</kbd> | list sessions |
 | prefix <kbd>Q</kbd> | end the session (asks) |
-| prefix <kbd>[</kbd> | copy mode: <kbd>v</kbd> select, <kbd>y</kbd> copy to clipboard, <kbd>q</kbd> quit |
+| prefix <kbd>[</kbd> | copy mode, to scroll back and select text: <kbd>v</kbd> select, <kbd>y</kbd> copy to clipboard, <kbd>q</kbd> quit |
 | prefix <kbd>Ctrl</kbd>+<kbd>S</kbd> | show / hide the status bar |
 | prefix <kbd>r</kbd> | reload config |
 | prefix <kbd>?</kbd> | list every binding |
