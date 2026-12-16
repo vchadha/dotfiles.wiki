@@ -122,8 +122,7 @@ The programs, fonts and themes to install are on [[Arch Setup]].
   others open floating.
 - Idle: locks after 5 minutes, turns screens off after 10, and locks before
   sleep.
-- Firefox in fullscreen keeps the screen awake, but only when it runs as an X11
-  app. The rule doesn't match Firefox running natively on Wayland.
+- Firefox in fullscreen keeps the screen awake.
 - Monitors and input devices come from the host package's
   `~/.config/sway/host.conf`.
 
