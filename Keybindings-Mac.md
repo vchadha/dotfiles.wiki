@@ -1,19 +1,12 @@
-Every shortcut on the Macs, by app. Rectangle and Ghostty use their default
-shortcuts; the repo doesn't change them.
+The Mac-only shortcuts, by app. Rectangle and Ghostty use their default
+shortcuts. The repo changes one Ghostty setting: the left Option key works as Alt.
 
 ## Watch out for
 
-- **Inside tmux, Ctrl+A, Ctrl+H, Ctrl+J, Ctrl+K and Ctrl+L belong to tmux.**
-  zsh never sees them, so these stop working in a tmux pane:
-  | Key | zsh would do | Instead, in tmux |
-  |---|---|---|
-  | Ctrl+A | start of line | press Ctrl+A twice, or <kbd>Home</kbd> |
-  | Ctrl+L | clear screen | `clear`, or Ghostty's <kbd>Cmd</kbd>+<kbd>K</kbd> |
-  | Ctrl+K | delete to end of line | — |
-  | Ctrl+H, Ctrl+J | backspace, enter | <kbd>Backspace</kbd>, <kbd>Return</kbd> |
-- **Option+J / Option+K (tmux windows) only work on U.S. keyboard layouts.**
-  On other layouts, Option+J types `∆` instead. To fix it, add
-  `macos-option-as-alt = left` to Ghostty's config.
+- **tmux takes five Ctrl keys from zsh.** [[Keybindings Shared]] lists them and
+  what to press instead.
+- **Only the left Option key works as Alt.** The right one still types special
+  characters, so use the left one for tmux's Option+J/K.
 - **Rectangle vs tmux:** Rectangle's Ctrl+Option+J/K snap windows to
   corners; tmux's Option+J/K (no Ctrl) switch windows. Close, but no clash.
 - **Rectangle asks which shortcuts to use the first time it runs.** This page
@@ -37,7 +30,7 @@ All Ctrl+Option.
 | <kbd>Shift</kbd>+<kbd>↑</kbd> | full height |
 
 Centre Section, Almost Maximise, and everything under Move to Edge,
-Quarters and Sixths have no shortcut. Rectangle's source also gives
+Fourths and Sixths have no shortcut. Rectangle's source also gives
 Ctrl+Option+Cmd+←/→ to previous / next display, but they aren't in the menu
 here; check Settings → Shortcuts if you use a second screen.
 
@@ -55,7 +48,7 @@ Mostly Cmd, so nothing here reaches tmux or zsh.
 | <kbd>Cmd</kbd>+<kbd>[</kbd> / <kbd>]</kbd> | previous / next split |
 | <kbd>Cmd</kbd>+<kbd>Option</kbd>+arrows | go to split in that direction |
 | <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>Return</kbd> | zoom split |
-| <kbd>Cmd</kbd>+<kbd>K</kbd> | clear screen |
+| <kbd>Cmd</kbd>+<kbd>K</kbd> | clear screen (does nothing inside tmux) |
 | <kbd>Cmd</kbd>+<kbd>F</kbd> | search |
 | <kbd>Cmd</kbd>+<kbd>=</kbd> / <kbd>-</kbd> / <kbd>0</kbd> | font bigger / smaller / reset |
 | <kbd>Cmd</kbd>+<kbd>Return</kbd> | fullscreen |
@@ -66,50 +59,6 @@ Mostly Cmd, so nothing here reaches tmux or zsh.
 Ghostty splits and tabs close with the window. tmux sessions survive it, and
 SSH disconnects.
 
-## tmux
+## tmux, zsh, vim
 
-Prefix is <kbd>Ctrl</kbd>+<kbd>A</kbd>: press it, let go, then the key.
-
-| Keys | Action |
-|---|---|
-| prefix <kbd>v</kbd> / <kbd>h</kbd> | split side by side / stacked |
-| <kbd>Ctrl</kbd>+<kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> | move between panes (no prefix) |
-| prefix <kbd>+</kbd> or <kbd>z</kbd> | zoom pane |
-| prefix <kbd>x</kbd> | close pane |
-| prefix <kbd>w</kbd> or <kbd>c</kbd> | new window |
-| prefix <kbd>n</kbd> | rename window |
-| <kbd>Option</kbd>+<kbd>J</kbd> / <kbd>K</kbd> | previous / next window (no prefix) |
-| prefix <kbd>1</kbd>…<kbd>9</kbd> | go to window |
-| prefix <kbd>X</kbd> | close window |
-| prefix <kbd>Ctrl</kbd>+<kbd>X</kbd> | close every other window (asks) |
-| prefix <kbd>d</kbd> | detach (session keeps running) |
-| prefix <kbd>s</kbd> | list sessions |
-| prefix <kbd>Q</kbd> | end the session (asks) |
-| prefix <kbd>[</kbd> | copy mode: <kbd>v</kbd> select, <kbd>y</kbd> copy to clipboard, <kbd>q</kbd> quit |
-| prefix <kbd>Ctrl</kbd>+<kbd>S</kbd> | show / hide the status bar |
-| prefix <kbd>r</kbd> | reload config |
-| prefix <kbd>?</kbd> | list every binding |
-
-From a shell: `tmux new -s name`, `tmux ls`, `tmux attach -t name`.
-
-## zsh
-
-| Keys | Action |
-|---|---|
-| <kbd>↑</kbd> / <kbd>↓</kbd> | history, matching the first word typed |
-| <kbd>→</kbd> or <kbd>End</kbd> | accept the grey suggestion |
-| <kbd>Tab</kbd> | fill in the first match; again, or arrow keys, for the rest |
-| <kbd>Ctrl</kbd>+<kbd>R</kbd> | search history |
-| <kbd>Esc</kbd> <kbd>Esc</kbd> | put `sudo` in front (or of the last command) |
-| <kbd>Ctrl</kbd>+<kbd>A</kbd> / <kbd>E</kbd> | start / end of line (in tmux, Ctrl+A twice) |
-| <kbd>Home</kbd> | start of line |
-| <kbd>Ctrl</kbd>+<kbd>W</kbd> / <kbd>U</kbd> | delete word / whole line |
-
-## vim
-
-| Keys | Action |
-|---|---|
-| <kbd>\\</kbd> <kbd>Space</kbd> | clear search highlight |
-| `gcc` / `gc{motion}` | toggle comment on line / range |
-| `:NERDTreeToggle` | file tree |
-| `:Goyo` | distraction-free mode |
+Same on every machine: see [[Keybindings Shared]].

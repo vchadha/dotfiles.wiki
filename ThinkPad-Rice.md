@@ -3,7 +3,7 @@ My Arch Linux setup on the ThinkPad, before the repo moved to Stow.
 System setup:
 
 + **OS**: Arch Linux
-+ **Display server**: [wayland](https://github.com/wayland-project/wayland)
++ **Display server**: [wayland](https://wayland.freedesktop.org/)
 + **WM**: [sway](https://github.com/swaywm/sway)
 + **Taskbar**: [waybar](https://github.com/Alexays/Waybar)
 + **Shell**: [zsh](https://wiki.archlinux.org/index.php/Zsh)
@@ -43,7 +43,7 @@ System setup:
 * [gotop](https://github.com/xxxserxxx/gotop)
 * [htop](https://github.com/htop-dev/htop/)
 * Special Appearance
-    * [buddhasay](https://github.com/luisonthekeyboard/buddhasay)
+    * buddhasay
 
 ### VSCode with Tokyo City Theme
 ![VS Code][vscode]

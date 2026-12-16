@@ -1,10 +1,9 @@
-Every shortcut on the ThinkPad (Arch + sway), by app. tmux, zsh and vim are
-the same as on the Mac.
+The ThinkPad-only shortcuts (Arch + sway), by app.
 
 ## Watch out for
 
-- **Inside tmux, Ctrl+A, Ctrl+H, Ctrl+J, Ctrl+K and Ctrl+L belong to tmux.**
-  The [[Keybindings Mac]] page has a table of what to press instead.
+- **tmux takes five Ctrl keys from zsh.** [[Keybindings Shared]] lists them and
+  what to press instead.
 - **kitty's shortcuts use Ctrl+Shift**, tmux's use Ctrl or the prefix, and
   sway's use Super, so none of them clash.
 
@@ -81,5 +80,4 @@ kitty's defaults; the config doesn't change any.
 
 ## tmux, zsh, vim
 
-Same as the Mac: see [[Keybindings Mac]]. (tmux copies with `wl-copy` here
-instead of `pbcopy`.)
+Same on every machine: see [[Keybindings Shared]].

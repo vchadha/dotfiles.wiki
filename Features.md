@@ -1,5 +1,6 @@
-What each package sets up. The [README](https://github.com/vchadha/dotfiles#whats-included)
-has the short list.
+What each package sets up. To install them, see the
+[README](https://github.com/vchadha/dotfiles#readme). Shortcuts are on
+[[Keybindings Shared]], [[Keybindings Mac]] and [[Keybindings ThinkPad]].
 
 ## `common` (every machine)
 
@@ -21,27 +22,23 @@ has the short list.
 - 5,000 commands, shared live between open terminals
 - A command repeated straight away is saved once
 - A command starting with a space isn't saved
-- <kbd>↑</kbd>/<kbd>↓</kbd> show only past commands that start with what
-  you've typed
 
 **Completion**
 
 - Exact match first, then case-insensitive
 - Partial words work: `f.b` completes to `foo.bar`
-- <kbd>Tab</kbd> fills in the first match straight away; <kbd>Tab</kbd> again
-  or the arrow keys move through the rest, grouped under headings
+- Matches are grouped under headings
+- `dots install` and `./install.sh` complete their flags and profile names
 
 **Plugins**
 
 - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions):
-  suggests the rest of the line from history in grey; <kbd>→</kbd> accepts.
-  `cd` commands are never suggested.
-- sudo: <kbd>Esc</kbd> <kbd>Esc</kbd> puts `sudo` in front of the current
-  line, or the last command if the line is empty.
+  suggests the rest of the line from history in grey. It stops once you've typed
+  more than 20 characters, and never suggests `cd` commands.
+- sudo: a shortcut that puts `sudo` in front of the current line, or the last
+  command if the line is empty.
 
-**Keys**: emacs-style, even though the editor is vim. <kbd>Ctrl</kbd>+<kbd>A</kbd>
-/ <kbd>E</kbd> go to the start / end of the line, <kbd>Ctrl</kbd>+<kbd>R</kbd>
-searches history.
+**Keys**: emacs-style, even though the editor is vim.
 
 **Aliases**: `ll` (`ls -al`), `lt` (`ls -lt`, newest first), `....` (up two
 folders).
@@ -68,25 +65,20 @@ environment variables only. The prompt, plugins, completion, aliases and
 
 - 4-space indent with spaces
 - Prose (Markdown, plain text, commit messages) wraps at 75 columns; code doesn't
-- Mouse on; search highlights as you type, <kbd>\\</kbd> <kbd>Space</kbd> clears it
+- Mouse on; search highlights as you type
 - Plugins:
   - [NERDTree](https://github.com/preservim/nerdtree) file tree, with
     [git status markers](https://github.com/Xuyuanp/nerdtree-git-plugin)
   - [vim-devicons](https://github.com/ryanoasis/vim-devicons): file icons
     (needs a Nerd Font)
-  - [tcomment](https://github.com/tomtom/tcomment_vim): `gcc` toggles a
-    comment on the line, `gc{motion}` on a range
-  - [goyo](https://github.com/junegunn/goyo.vim): `:Goyo` for distraction-free
-    writing
+  - [tcomment](https://github.com/tomtom/tcomment_vim): comment and uncomment code
+  - [goyo](https://github.com/junegunn/goyo.vim): distraction-free writing
 
 ### tmux
 
-Prefix is <kbd>Ctrl</kbd>+<kbd>a</kbd>; press it twice to send
-<kbd>Ctrl</kbd>+<kbd>a</kbd> to the shell. Windows and panes are numbered
-from 1. Every key is on [[Keybindings Mac]] (same on the ThinkPad).
-
-Copy mode uses vi keys: <kbd>v</kbd> starts a selection, <kbd>y</kbd> copies
-it to the system clipboard. Mouse is on and scrollback is 20,000 lines.
+The prefix is <kbd>Ctrl</kbd>+<kbd>A</kbd>. Windows and panes are numbered from 1,
+the mouse is on, and scrollback is 20,000 lines. Copy mode uses vi keys and copies
+to the system clipboard.
 
 ### uv
 
@@ -114,20 +106,24 @@ rest of `~/.claude` (transcripts, memory, login) is never tracked.
 - **Colima**: `DOCKER_HOST` points at Colima's socket, once `~/.colima` exists
 - **AWS SAM CLI** telemetry off
 - **`og [remote]`**: opens the repo's remote (default `origin`) in the browser
+- **[Ghostty](https://ghostty.org)**: the left Option key works as Alt, on every
+  keyboard layout
 - tmux copies with `pbcopy`
 - gotop's config is linked into `~/Library/Application Support/gotop/`, where
   gotop looks for it on macOS
 
 ## `arch` (every Arch machine)
 
-### sway
+The programs, fonts and themes to install are on [[Arch Setup]].
 
-<kbd>Super</kbd> is the modifier; every key is on [[Keybindings ThinkPad]].
+### sway
 
 - Gaps between windows. kitty, Nautilus, pavucontrol, Blueman and a few
   others open floating.
 - Idle: locks after 5 minutes, turns screens off after 10, and locks before
-  sleep. Firefox in fullscreen keeps the screen awake.
+  sleep.
+- Firefox in fullscreen keeps the screen awake, but only when it runs as an X11
+  app. The rule doesn't match Firefox running natively on Wayland.
 - Monitors and input devices come from the host package's
   `~/.config/sway/host.conf`.
 
